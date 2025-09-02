@@ -1,0 +1,151 @@
+:root {
+  --input-padding-x: 1.5rem;
+  --input-padding-y: .75rem;
+}
+
+body {
+  background: url("img/bg.jpg") center center / cover no-repeat;
+
+}
+
+.navbar {
+  padding: 7px 50px;
+}
+
+.navbar-collapse {
+  justify-content: end;
+}
+
+.imgLogo {
+  width: 250px;
+  height: 100px;
+  cursor: pointer;
+}
+
+.dropdown {
+  color: #871728 !important;
+  border: 1px solid #871728;
+  border-radius: 40px;
+}
+
+#Dropdown {
+  color: #871728 !important;
+  padding: 0px 5px;
+}
+
+.heading {
+  color: #871728;
+  margin: 0px 8px;
+  font-size: 26px;
+  font-family: Inter;
+
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.card-signin {
+  border-radius: 30px;
+  width: 85%;
+  margin: auto;
+}
+
+.card-title {
+  margin-bottom: 2rem;
+  /* font-family: Gotham pro; */
+  font-weight: 700;
+}
+
+.card-body {
+  padding: 1rem;
+  background-color: #871728;
+  border-radius: 15px;
+  box-shadow: #99632E 3px 0px 6px 1px;
+}
+
+.btn {
+  border-radius: 5rem;
+  letter-spacing: .1rem;
+  font-weight: bold;
+  padding: 1rem;
+  transition: all 0.2s;
+  background-color: #EA9355 !important;
+  box-shadow: 5px 6px 10px 0px #FFFFFF40 inset;
+  box-shadow: -5px -6px 10px 0px #A85E2A inset;
+}
+
+.center {
+  justify-content: center;
+}
+
+.btn-google {
+  margin: 0px 4px;
+  font-size: 10px;
+  height: 33px;
+  padding: 6px 14px;
+  border-radius: 8px;
+
+}
+
+.btn-facebook {
+  margin: 0px 4px;
+  font-size: 10px;
+  height: 33px;
+  padding: 6px 7px;
+  border-radius: 8px;
+
+}
+
+.form-label-group {
+  margin-bottom: 20px;
+}
+
+.custom-control-label {
+  margin: 0px 25px;
+}
+
+.login-btn {
+  width: 66%;
+  margin: auto;
+  padding: 10px 0px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  position: relative;
+  width: 90%;
+  border-radius: 0;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid #cccccc;
+  background-color: transparent;
+  padding: 0px 7px;
+  margin: auto;
+
+  &+label {
+    position: absolute;
+    top: 10px;
+    left: 3px;
+    font-size: 16px;
+    color: #cccccc;
+    transition: all 0.4s ease-out;
+  }
+}
+
+.text-clr {
+  font-family: Gruppo;
+  color: #f5f5f575;
+}
+
+.text-clor {
+  color: #A85E2A;
+}
+
+.hr-width {
+  width: 50%;
+  margin: auto;
+  color: #f5f5f575;
+}
